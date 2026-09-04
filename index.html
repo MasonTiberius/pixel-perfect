@@ -1,19 +1,18 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Milk &amp; Honey — Commissary Kitchen | Where good ideas rise</title>
-<meta name="description" content="A clean, fully equipped 5,200 sq. ft. commissary kitchen for food trucks, caterers, bakers, and food makers ready to scale with confidence." />
-<meta name="theme-color" content="#faf5ec" />
-<meta property="og:title" content="Milk &amp; Honey — Where good ideas rise" />
-<meta property="og:description" content="A warm, fully equipped commissary kitchen for food entrepreneurs ready to scale with confidence." />
-<meta property="og:type" content="website" />
+<meta name="description" content="A clean, fully equipped 5,200 sq. ft. commissary kitchen for food trucks, caterers, bakers, and food makers ready to scale with confidence.">
+<meta name="theme-color" content="#faf5ec">
+<meta property="og:title" content="Milk &amp; Honey — Where good ideas rise">
+<meta property="og:description" content="A warm, fully equipped commissary kitchen for food entrepreneurs ready to scale with confidence.">
+<meta property="og:type" content="website">
 
 <!-- Fonts -->
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
 
 <style>
 /* =========================================================
@@ -185,22 +184,6 @@ header.scrolled{border-color:var(--line);box-shadow:0 6px 20px -16px rgba(60,40,
 .policy li{margin-bottom:6px;}
 .fineprint{text-align:center;font-size:.85rem;color:var(--ink-soft);margin-top:22px;font-style:italic;}
 
-/* ---------- Member portal ---------- */
-.portal{background:linear-gradient(135deg,#2a2017,#3c2c16);color:var(--cream);overflow:hidden;position:relative;}
-.portal .container{position:relative;z-index:1;}
-.portal h2,.portal .eyebrow{color:#fff;}
-.portal .eyebrow{color:var(--honey-soft);}
-.portal-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
-.portal ul{list-style:none;margin:1.4rem 0;padding:0;}
-.portal li{display:flex;gap:.7rem;padding:9px 0;color:rgba(250,245,236,.9);}
-.portal li .ck{color:var(--honey-soft);font-weight:700;}
-.portal-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:30px;backdrop-filter:blur(6px);}
-.portal-card h3{color:#fff;}
-.mock-cal{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:18px 0;}
-.mock-cal div{aspect-ratio:1;border-radius:8px;background:rgba(255,255,255,.08);display:grid;place-items:center;font-size:.72rem;color:rgba(255,255,255,.7);}
-.mock-cal div.busy{background:var(--honey);color:#fff;font-weight:600;}
-.mock-cal div.open{background:rgba(207,224,194,.25);color:#dfeed3;}
-
 /* ---------- FAQ ---------- */
 .faq-list{max-width:820px;margin:42px auto 0;}
 .faq-item{border-bottom:1px solid var(--line);}
@@ -220,6 +203,8 @@ header.scrolled{border-color:var(--line);box-shadow:0 6px 20px -16px rgba(60,40,
 .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--honey);box-shadow:0 0 0 3px rgba(200,134,43,.18);}
 .field.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:0;}
 .form-note{font-size:.82rem;color:var(--ink-soft);margin-top:8px;}
+.form-status{display:none;color:var(--sage);font-weight:600;margin-top:14px;text-align:center;}
+.honeypot{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;}
 
 /* ---------- Footer ---------- */
 footer{background:var(--ink);color:rgba(250,245,236,.75);padding:64px 0 32px;}
@@ -238,7 +223,7 @@ footer a:hover{color:var(--honey-soft);}
 
 /* ---------- Responsive ---------- */
 @media(max-width:980px){
-  .hero-inner,.split,.portal-inner,.apply-grid{grid-template-columns:1fr;}
+  .hero-inner,.split,.apply-grid{grid-template-columns:1fr;}
   .hero-photo{height:340px;order:-1;}
   .cards-4,.steps-grid{grid-template-columns:repeat(2,1fr);}
   .cards-3,.who-grid,.equip-grid,.price-grid,.price-extra,.foot-grid{grid-template-columns:1fr 1fr;}
@@ -270,9 +255,7 @@ footer a:hover{color:var(--honey-soft);}
       </ul>
     </nav>
     <div class="nav-cta">
-      <!-- Member Login points to your booking platform (e.g. The Food Corridor). Replace URL. -->
-      <a class="btn btn-ghost" href="https://app.thefoodcorridor.com" target="_blank" rel="noopener">Member Login</a>
-      <a class="btn btn-primary" href="#apply">Apply</a>
+      <a class="btn btn-primary interest-link" data-interest="Membership application" href="#contact">Get in Touch</a>
       <button class="menu-toggle" id="menuToggle" aria-label="Menu"><span></span><span></span><span></span></button>
     </div>
   </div>
@@ -289,8 +272,8 @@ footer a:hover{color:var(--honey-soft);}
       <h1>Your professional <span>launchpad</span> for food.</h1>
       <p class="lead">A clean, fully equipped 5,200 sq. ft. commissary kitchen for food trucks, caterers, bakers, and food makers ready to scale with confidence.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#apply">Apply for Membership</a>
-        <a class="btn btn-ghost" href="#apply">Book a Private Tour</a>
+        <a class="btn btn-primary interest-link" data-interest="Membership application" href="#contact">Apply for Membership</a>
+        <a class="btn btn-ghost interest-link" data-interest="Private tour" href="#contact">Request a Private Tour</a>
       </div>
     </div>
     <div class="reveal">
@@ -491,7 +474,7 @@ footer a:hover{color:var(--honey-soft);}
         </ul>
         <div class="rate-row"><span>Peak (6am–Midnight)</span><strong>$12/hr</strong></div>
         <div class="rate-row"><span>Off-Peak (Midnight–6am)</span><strong>$10/hr</strong></div>
-        <a class="btn btn-ghost" href="#apply" style="margin-top:20px;justify-content:center;">Apply</a>
+        <a class="btn btn-ghost interest-link" data-interest="Membership application" href="#contact" style="margin-top:20px;justify-content:center;">Apply</a>
       </div>
 
       <!-- Food Truck Member (featured) -->
@@ -509,7 +492,7 @@ footer a:hover{color:var(--honey-soft);}
         </ul>
         <div class="rate-row"><span>Overage — Peak</span><strong>$12/hr</strong></div>
         <div class="rate-row"><span>Overage — Off-Peak</span><strong>$6/hr</strong></div>
-        <a class="btn btn-primary" href="#apply" style="margin-top:20px;justify-content:center;">Apply</a>
+        <a class="btn btn-primary interest-link" data-interest="Membership application" href="#contact" style="margin-top:20px;justify-content:center;">Apply</a>
       </div>
 
       <!-- Private Kitchen Space -->
@@ -525,7 +508,7 @@ footer a:hover{color:var(--honey-soft);}
         </ul>
         <div class="rate-row"><span>Storage</span><strong>Add-on</strong></div>
         <div class="rate-row"><span>Agreement</span><strong>Required</strong></div>
-        <a class="btn btn-ghost" href="#apply" style="margin-top:20px;justify-content:center;">Inquire</a>
+        <a class="btn btn-ghost interest-link" data-interest="Private kitchen inquiry" href="#contact" style="margin-top:20px;justify-content:center;">Inquire</a>
       </div>
     </div>
 
@@ -534,29 +517,29 @@ footer a:hover{color:var(--honey-soft);}
       <div class="mini">
         <h4>Non-Member Hourly</h4>
         <table>
-          <tr><td>1–3 hrs · Peak</td><td>$30/hr</td></tr>
+          <tbody><tr><td>1–3 hrs · Peak</td><td>$30/hr</td></tr>
           <tr><td>1–3 hrs · Off-Peak</td><td>$15/hr</td></tr>
           <tr><td>4+ hrs same day · Peak</td><td>$22/hr</td></tr>
           <tr><td>4+ hrs same day · Off-Peak</td><td>$15/hr</td></tr>
-        </table>
+        </tbody></table>
         <p class="form-note" style="margin-top:12px;">2-hr minimum. Hours reset each calendar day. $300 deposit held on file.</p>
       </div>
       <div class="mini">
         <h4>Storage Add-Ons</h4>
         <table>
-          <tr><td>Dry Storage</td><td>$10 / sq ft / mo</td></tr>
+          <tbody><tr><td>Dry Storage</td><td>$10 / sq ft / mo</td></tr>
           <tr><td>Cold Storage</td><td>$20 / sq ft / mo</td></tr>
           <tr><td>Freezer Storage</td><td>$40 / sq ft / mo</td></tr>
-        </table>
+        </tbody></table>
         <p class="form-note" style="margin-top:12px;">Assigned, labeled &amp; billed separately. Based on availability.</p>
       </div>
       <div class="mini">
         <h4>Deposits</h4>
         <table>
-          <tr><td>Non-Member</td><td>$300</td></tr>
+          <tbody><tr><td>Non-Member</td><td>$300</td></tr>
           <tr><td>Kitchen Member</td><td>$200</td></tr>
           <tr><td>Food Truck Member</td><td>$200 + 1st &amp; last</td></tr>
-        </table>
+        </tbody></table>
         <p class="form-note" style="margin-top:12px;">Non-member deposit refunded after 90 days of inactivity with no outstanding issues.</p>
       </div>
     </div>
@@ -573,37 +556,6 @@ footer a:hover{color:var(--honey-soft);}
   </div>
 </section>
 
-<!-- ============ MEMBER PORTAL ============ -->
-<section id="portal" class="portal">
-  <div class="container portal-inner">
-    <div class="reveal">
-      <p class="eyebrow">Member portal</p>
-      <h2>Book your kitchen time online</h2>
-      <p class="lead" style="color:rgba(250,245,236,.85);">Approved members log in to reserve stations and equipment, manage storage, and keep card-on-file billing in one place. Admins set per-account limits — like monthly hour caps and priority booking — so the kitchen runs fairly for everyone.</p>
-      <ul>
-        <li><span class="ck">✓</span> Real-time station &amp; equipment scheduling</li>
-        <li><span class="ck">✓</span> Per-member monthly hour caps &amp; overage rates</li>
-        <li><span class="ck">✓</span> 2-hour minimum blocks with 30-min cleaning buffers</li>
-        <li><span class="ck">✓</span> Automatic per-session billing &amp; invoices</li>
-      </ul>
-      <a class="btn btn-light" href="https://app.thefoodcorridor.com" target="_blank" rel="noopener">Go to Member Login</a>
-    </div>
-    <div class="reveal">
-      <div class="portal-card">
-        <h3>This week's availability</h3>
-        <p style="color:rgba(250,245,236,.7);font-size:.9rem;">Bakery Oven · Station 2</p>
-        <div class="mock-cal">
-          <div>M</div><div>T</div><div>W</div><div>T</div><div>F</div>
-          <div class="busy">6a</div><div class="open">6a</div><div class="busy">6a</div><div class="open">6a</div><div class="open">6a</div>
-          <div class="open">10a</div><div class="busy">10a</div><div class="open">10a</div><div class="open">10a</div><div class="busy">10a</div>
-          <div class="busy">2p</div><div class="open">2p</div><div class="open">2p</div><div class="busy">2p</div><div class="open">2p</div>
-        </div>
-        <p style="font-size:.82rem;color:rgba(250,245,236,.6);margin:0;">Illustrative only — powered by your booking platform once connected.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ============ FAQ ============ -->
 <section id="faq">
   <div class="container">
@@ -616,7 +568,7 @@ footer a:hover{color:var(--honey-soft);}
       <div class="faq-item"><button class="faq-q">Do I need to be licensed before applying?<span class="pm">+</span></button><div class="faq-a"><p>Licensing requirements vary by business type. Some members apply while finalizing permits; others are fully licensed at application. We'll review your status during the application process and guide you on next steps.</p></div></div>
       <div class="faq-item"><button class="faq-q">Is equipment shared?<span class="pm">+</span></button><div class="faq-a"><p>Yes. Most equipment is shared and scheduled. Members are expected to clean and return equipment immediately after use so it's ready for the next operator.</p></div></div>
       <div class="faq-item"><button class="faq-q">Do you offer storage?<span class="pm">+</span></button><div class="faq-a"><p>Yes — dry, refrigerated, and frozen. Storage is assigned, labeled, and billed separately from kitchen time. Space is limited and approved based on availability and usage needs.</p></div></div>
-      <div class="faq-item"><button class="faq-q">How is kitchen time scheduled?<span class="pm">+</span></button><div class="faq-a"><p>Kitchen time is scheduled based on station type, equipment needs, and availability through our member portal. This helps ensure fair access and smooth operations for all members.</p></div></div>
+      <div class="faq-item"><button class="faq-q">How is kitchen time scheduled?<span class="pm">+</span></button><div class="faq-a"><p>After onboarding, members coordinate kitchen time based on station type, equipment needs, and availability. We’ll explain the current scheduling process before you receive kitchen access.</p></div></div>
       <div class="faq-item"><button class="faq-q">Can I bring my own equipment?<span class="pm">+</span></button><div class="faq-a"><p>Possibly. All personal equipment must be reviewed and approved in advance — we consider size, electrical needs, placement, and safety. Personal equipment cannot be placed under the hood, and dedicated or semi-private space may be required.</p></div></div>
       <div class="faq-item"><button class="faq-q">What if I only need the kitchen occasionally?<span class="pm">+</span></button><div class="faq-a"><p>We're best suited for businesses that need consistent access. Occasional or one-time use may be available depending on scheduling, but membership approval is still required.</p></div></div>
       <div class="faq-item"><button class="faq-q">What makes Milk &amp; Honey different?<span class="pm">+</span></button><div class="faq-a"><p>We're intentionally curated. We prioritize cleanliness, professional standards, and accountability. Members are prescreened, equipment is maintained, and expectations are enforced — creating a kitchen where serious food businesses can thrive.</p></div></div>
@@ -624,37 +576,48 @@ footer a:hover{color:var(--honey-soft);}
   </div>
 </section>
 
-<!-- ============ APPLY ============ -->
-<section id="apply" class="apply">
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="apply">
   <div class="container apply-grid">
     <div class="reveal">
-      <p class="eyebrow">Apply for membership</p>
-      <h2>Let's see if we're a fit</h2>
-      <p class="lead">Submit the Prospective User Form below. We'll review your business and reach out to schedule a private tour. Approved applicants complete onboarding before receiving kitchen access.</p>
+      <p class="eyebrow">Get in touch</p>
+      <h2>Tell us how we can help</h2>
+      <p class="lead">Apply for membership, request a private tour, or ask a question. We’ll review your message and follow up with the right next step.</p>
       <p style="font-family:'Fraunces',serif;font-style:italic;font-size:1.2rem;color:var(--honey-deep);">"Where good ideas rise."</p>
     </div>
-    <form class="form reveal" onsubmit="event.preventDefault(); this.querySelector('.form-status').style.display='block';">
-      <div class="field two">
-        <div class="field"><label for="first-name">First name</label><input id="first-name" name="first-name" autocomplete="given-name" required placeholder="Jane" /></div>
-        <div class="field"><label for="last-name">Last name</label><input id="last-name" name="last-name" autocomplete="family-name" required placeholder="Baker" /></div>
+    <form class="form reveal" action="https://formsubmit.co/fabiola@milkandhoney.kitchen" method="POST">
+      <input type="hidden" name="_subject">
+      <input type="hidden" name="_template">
+      <input type="hidden" name="_next">
+      <input type="hidden" name="_url">
+      <div class="honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="_honey" tabindex="-1" autocomplete="off"></div>
+      <div class="field"><label for="interest">What can we help with?</label>
+        <select id="interest" name="interest" required="">
+          <option value="">Select one…</option>
+          <option>Membership application</option><option>Private tour</option><option>Private kitchen inquiry</option><option>General question</option>
+        </select>
       </div>
-      <div class="field"><label for="business-name">Business name</label><input id="business-name" name="business-name" autocomplete="organization" required placeholder="Jane's Sourdough Co." /></div>
       <div class="field two">
-        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@business.com" /></div>
-        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555" /></div>
+        <div class="field"><label for="first-name">First name</label><input id="first-name" name="first-name" autocomplete="given-name" required="" placeholder="Jane"></div>
+        <div class="field"><label for="last-name">Last name</label><input id="last-name" name="last-name" autocomplete="family-name" required="" placeholder="Baker"></div>
       </div>
-      <div class="field"><label for="business-type">Business type</label>
-        <select id="business-type" name="business-type" required>
+      <div class="field"><label for="business-name">Business name <span aria-hidden="true">(optional)</span></label><input id="business-name" name="business-name" autocomplete="organization" placeholder="Jane's Sourdough Co."></div>
+      <div class="field two">
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required="" placeholder="you@business.com"></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555"></div>
+      </div>
+      <div class="field"><label for="business-type">Business type <span aria-hidden="true">(optional)</span></label>
+        <select id="business-type" name="business-type">
           <option value="">Select one…</option>
           <option>Baker / Pastry Chef</option><option>Meal Prep Company</option><option>CPG / Food Startup</option>
           <option>Chocolatier</option><option>Allergy-Free Brand</option><option>Farmer / Value-Added Producer</option>
           <option>Food Truck</option><option>Caterer</option><option>Pop-Up Chef</option><option>Class Presenter</option><option>Other</option>
         </select>
       </div>
-      <div class="field"><label for="production-goals">Equipment needs &amp; production goals</label><textarea id="production-goals" name="production-goals" rows="3" placeholder="Tell us about your business, the equipment you need, and your monthly volume."></textarea></div>
-      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center;">Submit application</button>
-      <p class="form-status" style="display:none;color:var(--sage);font-weight:600;margin-top:14px;text-align:center;">Thanks! This is a demo form — connect it to email or a form service to receive submissions.</p>
-      <p class="form-note">By applying you agree to our membership review process. Final pricing is confirmed during your tour &amp; onboarding.</p>
+      <div class="field"><label for="message">How can we help?</label><textarea id="message" name="message" rows="4" required="" placeholder="Tell us about your business, the tour you’d like to schedule, or the question you have."></textarea></div>
+      <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center;">Send inquiry</button>
+      <p class="form-status" role="status">Thanks! Your message was sent. We’ll be in touch soon.</p>
+      <p class="form-note">Membership applications are reviewed before tours and onboarding. Final pricing is confirmed directly with approved applicants.</p>
     </form>
   </div>
 </section>
@@ -673,12 +636,12 @@ footer a:hover{color:var(--honey-soft);}
         <ul><li><a href="#why">Why Us</a></li><li><a href="#equipment">Equipment</a></li><li><a href="#membership">Membership</a></li><li><a href="#pricing">Pricing</a></li></ul>
       </div>
       <div>
-        <h4>Members</h4>
-        <ul><li><a href="https://app.thefoodcorridor.com" target="_blank" rel="noopener">Member Login</a></li><li><a href="#portal">Book Kitchen Time</a></li><li><a href="#faq">FAQ</a></li></ul>
+        <h4>Information</h4>
+        <ul><li><a href="#membership">How Membership Works</a></li><li><a href="#pricing">Rates &amp; Policies</a></li><li><a href="#faq">FAQ</a></li></ul>
       </div>
       <div>
         <h4>Get in touch</h4>
-        <ul><li><a href="#apply">Apply for Membership</a></li><li><a href="#apply">Book a Tour</a></li><li><a href="mailto:hello@milkandhoneykitchen.com">hello@milkandhoneykitchen.com</a></li></ul>
+        <ul><li><a class="interest-link" data-interest="Membership application" href="#contact">Apply for Membership</a></li><li><a class="interest-link" data-interest="Private tour" href="#contact">Request a Tour</a></li><li><a href="mailto:fabiola@milkandhoney.kitchen">fabiola@milkandhoney.kitchen</a></li></ul>
       </div>
     </div>
     <div class="foot-bottom">
@@ -713,6 +676,20 @@ document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 
 // Year
 document.getElementById('yr').textContent=new Date().getFullYear();
+
+// Carry the selected inquiry type into the contact form
+const interest=document.getElementById('interest');
+document.querySelectorAll('.interest-link').forEach(link=>{
+  link.addEventListener('click',()=>{interest.value=link.dataset.interest||'';});
+});
+
+// Show a friendly confirmation after FormSubmit returns to the site
+const params=new URLSearchParams(location.search);
+if(params.get('submitted')==='true'){
+  document.querySelector('.form-status').style.display='block';
+  history.replaceState({},'',location.pathname+'#contact');
+}
 </script>
-</body>
-</html>
+
+
+</body><div id="codex-browser-sidebar-comments-root" style="position: fixed; inset: 0px; pointer-events: none; z-index: 2147483647;"></div></html>
