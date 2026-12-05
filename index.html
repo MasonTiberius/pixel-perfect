@@ -2,12 +2,38 @@
 <html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Milk &amp; Honey — Commissary Kitchen | Where good ideas rise</title>
-<meta name="description" content="A clean, fully equipped 5,200 sq. ft. commissary kitchen for food trucks, caterers, bakers, and food makers ready to scale with confidence.">
+<title>Commissary Kitchen in Murray, Utah | Milk &amp; Honey</title>
+<meta name="description" content="Rent a fully equipped commissary kitchen in Murray, Utah, serving the Salt Lake City area. Explore kitchen memberships and overnight food truck parking.">
+<link rel="canonical" href="https://milkandhoney.kitchen/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#faf5ec">
-<meta property="og:title" content="Milk &amp; Honey — Where good ideas rise">
-<meta property="og:description" content="A warm, fully equipped commissary kitchen for food entrepreneurs ready to scale with confidence.">
+<meta property="og:title" content="Commissary Kitchen in Murray, Utah | Milk &amp; Honey">
+<meta property="og:description" content="Rent a fully equipped commissary kitchen in Murray, Utah, serving the Salt Lake City area. Explore kitchen memberships and overnight food truck parking.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://milkandhoney.kitchen/">
+<meta property="og:site_name" content="Milk &amp; Honey Commissary Kitchen">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Milk & Honey Commissary Kitchen",
+  "url": "https://milkandhoney.kitchen/",
+  "email": "fabiola@milkandhoney.kitchen",
+  "description": "Rent a fully equipped commissary kitchen in Murray, Utah, serving the Salt Lake City area. Explore kitchen memberships and overnight food truck parking.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "229 W 4800 S",
+    "addressLocality": "Salt Lake City",
+    "addressRegion": "UT",
+    "postalCode": "84107",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    "Murray, Utah",
+    "Salt Lake City, Utah"
+  ]
+}
+</script>
 
 <!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -156,22 +182,22 @@ header.scrolled{border-color:var(--line);box-shadow:0 6px 20px -16px rgba(60,40,
 
 /* ---------- Pricing ---------- */
 .pricing{background:var(--cream-2);}
-.price-grid{grid-template-columns:repeat(3,1fr);margin-top:46px;align-items:start;}
+.price-grid{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:24px;align-items:stretch;}
+.kitchen-plans{margin-top:42px;}
+.plan .plan-action{margin-top:auto;justify-content:center;}
+.plan .plan-hours{margin:.45rem 0 1.2rem;}
 .plan{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:32px 28px;box-shadow:var(--shadow-sm);position:relative;display:flex;flex-direction:column;height:100%;}
 .plan.featured{border:2px solid var(--honey);box-shadow:var(--shadow);}
-.plan .tag{position:absolute;top:-13px;left:28px;background:var(--honey);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 12px;border-radius:999px;}
 .plan h3{margin-bottom:.2rem;}
 .plan .price{font-family:'Fraunces',serif;font-size:2.5rem;color:var(--ink);line-height:1;margin:.3rem 0 .2rem;}
 .plan .price small{font-size:.95rem;color:var(--ink-soft);font-family:'Inter',sans-serif;font-weight:500;}
-.plan .sub{font-size:.9rem;color:var(--ink-soft);min-height:2.6em;}
 .plan ul{list-style:none;margin:18px 0 22px;padding:0;flex:1;}
 .plan li{padding:8px 0;font-size:.93rem;border-bottom:1px dashed var(--line);display:flex;gap:.55rem;}
 .plan li:last-child{border-bottom:0;}
 .plan li::before{content:"✦";color:var(--honey);flex:none;}
-.rate-row{display:flex;justify-content:space-between;font-size:.9rem;color:var(--ink-soft);padding:4px 0;}
 
 /* Secondary pricing tables */
-.price-extra{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:28px;}
+.price-extra{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:28px;}
 .mini{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px;}
 .mini h4{font-family:'Fraunces',serif;font-size:1.1rem;margin-bottom:12px;}
 .mini table{width:100%;border-collapse:collapse;font-size:.9rem;}
@@ -269,8 +295,8 @@ footer a:hover{color:var(--honey-soft);}
   <div class="container hero-inner">
     <div class="reveal">
       <p class="tagline">Where good ideas rise.</p>
-      <h1>Your professional <span>launchpad</span> for food.</h1>
-      <p class="lead">A clean, fully equipped 5,200 sq. ft. commissary kitchen for food trucks, caterers, bakers, and food makers ready to scale with confidence.</p>
+      <h1>A <span>commissary kitchen</span> in Murray, Utah</h1>
+      <p class="lead">A fully equipped 5,200 sq. ft. shared commercial kitchen for food trucks, caterers, bakers, and food makers in the Salt Lake City area.</p>
       <div class="hero-cta">
         <a class="btn btn-primary interest-link" data-interest="Membership application" href="#contact">Apply for Membership</a>
         <a class="btn btn-ghost interest-link" data-interest="Private tour" href="#contact">Request a Private Tour</a>
@@ -315,7 +341,7 @@ footer a:hover{color:var(--honey-soft);}
       <div class="card">
         <div class="ico">📈</div>
         <h3>Space That Grows</h3>
-        <p>From shared prep areas to semi-private and private spaces, our layout adapts as your business evolves — plus a climate-controlled specialty room.</p>
+        <p>Shared prep areas and a climate-controlled specialty room support a range of production needs.</p>
       </div>
       <div class="card">
         <div class="ico">🤝</div>
@@ -455,90 +481,57 @@ footer a:hover{color:var(--honey-soft);}
 <section id="pricing" class="pricing">
   <div class="container">
     <div class="center reveal" style="max-width:720px;">
-      <p class="eyebrow">Pricing &amp; rate schedule</p>
-      <h2>Fair, transparent, flexible</h2>
-      <p class="lead center">Membership costs reflect how you actually use the kitchen — so smaller businesses aren't subsidizing larger operations, and members only pay for what they truly need.</p>
+      <h2>Pricing &amp; Rates</h2>
     </div>
 
-    <div class="grid price-grid reveal">
-      <!-- Kitchen Member -->
-      <div class="plan">
-        <h3>Kitchen Member</h3>
-        <div class="price">$500<small>/month</small></div>
-        <p class="sub">First-priority booking with member hourly rates.</p>
-        <ul>
-          <li>First-priority booking</li>
-          <li>2-hour minimum per session</li>
-          <li>Billed per session at booking</li>
-          <li>Card on file required</li>
-        </ul>
-        <div class="rate-row"><span>Peak (6am–Midnight)</span><strong>$12/hr</strong></div>
-        <div class="rate-row"><span>Off-Peak (Midnight–6am)</span><strong>$10/hr</strong></div>
-        <a class="btn btn-ghost interest-link" data-interest="Membership application" href="#contact" style="margin-top:20px;justify-content:center;">Apply</a>
-      </div>
-
-      <!-- Food Truck Member (featured) -->
-      <div class="plan featured">
-        <span class="tag">Most complete</span>
-        <h3>Food Truck Member</h3>
-        <div class="price">$850<small>/month</small></div>
-        <p class="sub">Includes overnight parking, utilities &amp; bundled storage.</p>
-        <ul>
-          <li>Up to 50 kitchen hrs / month</li>
-          <li>Dedicated overnight parking + hookups</li>
-          <li>Water, garbage &amp; gray water dump</li>
-          <li>Dry (2'×4' rack) + Cold (4'×20") storage</li>
-          <li>Freezer: half fast rack</li>
-        </ul>
-        <div class="rate-row"><span>Overage — Peak</span><strong>$12/hr</strong></div>
-        <div class="rate-row"><span>Overage — Off-Peak</span><strong>$6/hr</strong></div>
-        <a class="btn btn-primary interest-link" data-interest="Membership application" href="#contact" style="margin-top:20px;justify-content:center;">Apply</a>
-      </div>
-
-      <!-- Private Kitchen Space -->
-      <div class="plan">
-        <h3>Private Kitchen Space</h3>
-        <div class="price">$11<small>/sq ft / mo</small></div>
-        <p class="sub">Your own dedicated space with unlimited hours.</p>
-        <ul>
-          <li>Unlimited kitchen hours</li>
-          <li>Dedicated private footprint</li>
-          <li>Storage via add-on pricing</li>
-          <li>Ideal for high-volume operations</li>
-        </ul>
-        <div class="rate-row"><span>Storage</span><strong>Add-on</strong></div>
-        <div class="rate-row"><span>Agreement</span><strong>Required</strong></div>
-        <a class="btn btn-ghost interest-link" data-interest="Private kitchen inquiry" href="#contact" style="margin-top:20px;justify-content:center;">Inquire</a>
+    <div class="kitchen-plans reveal">
+      <h3>Kitchen Member</h3>
+      <p>All Kitchen Member packages include storage.</p>
+      <div class="grid price-grid">
+        <article class="plan">
+          <h4>Intro</h4>
+          <p class="price">$650<small>/month</small></p>
+          <p class="plan-hours">40 kitchen hours per month</p>
+          <a class="btn btn-ghost interest-link plan-action" data-interest="Membership application" href="#contact" aria-label="Apply for Intro">Apply</a>
+        </article>
+        <article class="plan">
+          <h4>Core</h4>
+          <p class="price">$870<small>/month</small></p>
+          <p class="plan-hours">60 kitchen hours per month</p>
+          <a class="btn btn-ghost interest-link plan-action" data-interest="Membership application" href="#contact" aria-label="Apply for Core">Apply</a>
+        </article>
+        <article class="plan">
+          <h4>Pro</h4>
+          <p class="price">$1,020<small>/month</small></p>
+          <p class="plan-hours">80 kitchen hours per month</p>
+          <a class="btn btn-ghost interest-link plan-action" data-interest="Membership application" href="#contact" aria-label="Apply for Pro">Apply</a>
+        </article>
+        <article class="plan">
+          <h4>Anchor</h4>
+          <p class="price">$1,275<small>/month</small></p>
+          <p class="plan-hours">100 kitchen hours per month</p>
+          <a class="btn btn-ghost interest-link plan-action" data-interest="Membership application" href="#contact" aria-label="Apply for Anchor">Apply</a>
+        </article>
       </div>
     </div>
 
-    <!-- Secondary tables -->
     <div class="price-extra reveal">
-      <div class="mini">
-        <h4>Non-Member Hourly</h4>
-        <table>
-          <tbody><tr><td>1–3 hrs · Peak</td><td>$30/hr</td></tr>
-          <tr><td>1–3 hrs · Off-Peak</td><td>$15/hr</td></tr>
-          <tr><td>4+ hrs same day · Peak</td><td>$22/hr</td></tr>
-          <tr><td>4+ hrs same day · Off-Peak</td><td>$15/hr</td></tr>
-        </tbody></table>
-        <p class="form-note" style="margin-top:12px;">2-hr minimum. Hours reset each calendar day. $300 deposit held on file.</p>
-      </div>
-      <div class="mini">
-        <h4>Storage Add-Ons</h4>
-        <table>
-          <tbody><tr><td>Dry Storage</td><td>$10 / sq ft / mo</td></tr>
-          <tr><td>Cold Storage</td><td>$20 / sq ft / mo</td></tr>
-          <tr><td>Freezer Storage</td><td>$40 / sq ft / mo</td></tr>
-        </tbody></table>
-        <p class="form-note" style="margin-top:12px;">Assigned, labeled &amp; billed separately. Based on availability.</p>
-      </div>
+      <article class="plan featured">
+        <h3>Standard Food Truck</h3>
+        <p class="price">$750<small>/month</small></p>
+        <ul>
+          <li>Dedicated overnight parking and hookups</li>
+          <li>Water, garbage disposal, and gray water dumping</li>
+          <li>Storage included</li>
+        </ul>
+        <a class="btn btn-primary interest-link plan-action" data-interest="Membership application" href="#contact" aria-label="Apply for Standard Food Truck">Apply</a>
+      </article>
       <div class="mini">
         <h4>Deposits</h4>
         <table>
           <tbody><tr><td>Non-Member</td><td>$300</td></tr>
           <tr><td>Kitchen Member</td><td>$200</td></tr>
-          <tr><td>Food Truck Member</td><td>$200 + 1st &amp; last</td></tr>
+          <tr><td>Standard Food Truck</td><td>$200 + 1st &amp; last</td></tr>
         </tbody></table>
         <p class="form-note" style="margin-top:12px;">Non-member deposit refunded after 90 days of inactivity with no outstanding issues.</p>
       </div>
@@ -547,6 +540,7 @@ footer a:hover{color:var(--honey-soft);}
     <div class="policy reveal">
       <h4>Deposit &amp; cleanliness policies</h4>
       <ul>
+        <li>Non-members must pay before their kitchen session.</li>
         <li>All clients must clean equipment and mop used areas within their reserved block time.</li>
         <li>Failed cleanup: $50 fee. Damage charged at actual repair/replacement cost. Repeat violations may result in suspension.</li>
         <li>A 30-minute buffer is scheduled between sessions to ensure a clean transition.</li>
@@ -567,10 +561,10 @@ footer a:hover{color:var(--honey-soft);}
       <div class="faq-item"><button class="faq-q">Do you accept everyone who applies?<span class="pm">+</span></button><div class="faq-a"><p>No. All members are prescreened to ensure a safe, respectful, and well-managed shared kitchen. Our review process helps protect the quality of the space and the success of our members.</p></div></div>
       <div class="faq-item"><button class="faq-q">Do I need to be licensed before applying?<span class="pm">+</span></button><div class="faq-a"><p>Licensing requirements vary by business type. Some members apply while finalizing permits; others are fully licensed at application. We'll review your status during the application process and guide you on next steps.</p></div></div>
       <div class="faq-item"><button class="faq-q">Is equipment shared?<span class="pm">+</span></button><div class="faq-a"><p>Yes. Most equipment is shared and scheduled. Members are expected to clean and return equipment immediately after use so it's ready for the next operator.</p></div></div>
-      <div class="faq-item"><button class="faq-q">Do you offer storage?<span class="pm">+</span></button><div class="faq-a"><p>Yes — dry, refrigerated, and frozen. Storage is assigned, labeled, and billed separately from kitchen time. Space is limited and approved based on availability and usage needs.</p></div></div>
+      <div class="faq-item"><button class="faq-q">Do you offer storage?<span class="pm">+</span></button><div class="faq-a"><p>Yes. Storage is included with all Kitchen Member packages and the Standard Food Truck plan.</p></div></div>
       <div class="faq-item"><button class="faq-q">How is kitchen time scheduled?<span class="pm">+</span></button><div class="faq-a"><p>After onboarding, members coordinate kitchen time based on station type, equipment needs, and availability. We’ll explain the current scheduling process before you receive kitchen access.</p></div></div>
       <div class="faq-item"><button class="faq-q">Can I bring my own equipment?<span class="pm">+</span></button><div class="faq-a"><p>Possibly. All personal equipment must be reviewed and approved in advance — we consider size, electrical needs, placement, and safety. Personal equipment cannot be placed under the hood, and dedicated or semi-private space may be required.</p></div></div>
-      <div class="faq-item"><button class="faq-q">What if I only need the kitchen occasionally?<span class="pm">+</span></button><div class="faq-a"><p>We're best suited for businesses that need consistent access. Occasional or one-time use may be available depending on scheduling, but membership approval is still required.</p></div></div>
+      <div class="faq-item"><button class="faq-q">What if I only need the kitchen occasionally?<span class="pm">+</span></button><div class="faq-a"><p>We're best suited for businesses that need consistent access. Contact us about availability for occasional or one-time kitchen use. Non-members must pay before their session.</p></div></div>
       <div class="faq-item"><button class="faq-q">What makes Milk &amp; Honey different?<span class="pm">+</span></button><div class="faq-a"><p>We're intentionally curated. We prioritize cleanliness, professional standards, and accountability. Members are prescreened, equipment is maintained, and expectations are enforced — creating a kitchen where serious food businesses can thrive.</p></div></div>
     </div>
   </div>
@@ -583,6 +577,7 @@ footer a:hover{color:var(--honey-soft);}
       <p class="eyebrow">Get in touch</p>
       <h2>Tell us how we can help</h2>
       <p class="lead">Apply for membership, request a private tour, or ask a question. We’ll review your message and follow up with the right next step.</p>
+      <p>Visit us in Murray, Utah<br><a href="https://www.google.com/maps/search/?api=1&amp;query=229+W+4800+S%2C+Salt+Lake+City%2C+UT+84107">229 W 4800 S, Salt Lake City, UT 84107 · Get directions</a></p>
       <p style="font-family:'Fraunces',serif;font-style:italic;font-size:1.2rem;color:var(--honey-deep);">"Where good ideas rise."</p>
     </div>
     <form class="form reveal" action="https://formsubmit.co/fabiola@milkandhoney.kitchen" method="POST">
@@ -594,7 +589,7 @@ footer a:hover{color:var(--honey-soft);}
       <div class="field"><label for="interest">What can we help with?</label>
         <select id="interest" name="interest" required="">
           <option value="">Select one…</option>
-          <option>Membership application</option><option>Private tour</option><option>Private kitchen inquiry</option><option>General question</option>
+          <option>Membership application</option><option>Private tour</option><option>General question</option>
         </select>
       </div>
       <div class="field two">
@@ -641,7 +636,7 @@ footer a:hover{color:var(--honey-soft);}
       </div>
       <div>
         <h4>Get in touch</h4>
-        <ul><li><a class="interest-link" data-interest="Membership application" href="#contact">Apply for Membership</a></li><li><a class="interest-link" data-interest="Private tour" href="#contact">Request a Tour</a></li><li><a href="mailto:fabiola@milkandhoney.kitchen">fabiola@milkandhoney.kitchen</a></li></ul>
+        <ul><li><a class="interest-link" data-interest="Membership application" href="#contact">Apply for Membership</a></li><li><a class="interest-link" data-interest="Private tour" href="#contact">Request a Tour</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=229+W+4800+S%2C+Salt+Lake+City%2C+UT+84107">229 W 4800 S, Salt Lake City, UT 84107</a></li><li><a href="mailto:fabiola@milkandhoney.kitchen">fabiola@milkandhoney.kitchen</a></li></ul>
       </div>
     </div>
     <div class="foot-bottom">
